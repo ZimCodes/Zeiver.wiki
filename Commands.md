@@ -1,13 +1,12 @@
-## Commands 
-### Positional
+# Positional
 __URL*s*...__
 
 Link(*s*) to the OD(*s*) you would like to download content from. 
 *_This is not needed if you are using `-i, --input-file`._
 
 ---
-### Options
-#### General
+# Options
+## General
 ***-h, --help***
 
 Prints help information.
@@ -36,7 +35,7 @@ Scan ODs displaying their content to the terminal. *A shortcut to enabling*
 `--verbose` *&* `--test`. **Deactivates Downloader & Recorder**.
 
 ---
-#### Download
+## Download
 
 ***-d, --depth***
 
@@ -73,7 +72,7 @@ Use only the Downloader to download all resources from links provided by `--inpu
 command line. *_This option takes precedence over all recorder and scraper options._*
 
 ---
-#### Recorder
+## Recorder
 
 ***--record***
 
@@ -112,7 +111,7 @@ alongside the number of file extensions. This option prevents the Recorder from 
 to stat files.
 
 ---
-#### File/Directory
+## File/Directory
 
 ***-i, --input-file***
 
@@ -160,7 +159,7 @@ Do not create a hierarchy of directories structured the same as the URL the file
 All files will be saved to the current output directory instead. *_Only available when downloading._
 
 ---
-#### Grabber
+## Grabber
 ***--print-headers***
 
 Prints all Response Headers to the terminal
